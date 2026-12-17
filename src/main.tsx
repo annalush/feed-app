@@ -346,7 +346,18 @@ function App() {
                         <div className="kpi-line">
                           <strong>{feeds.length}</strong>
                           <span className="kpi-meta">
-                            {locations.length} мест хранения
+                            {locations.length}{" "}
+                            {
+                              {
+                                one: "место",
+                                few: "места",
+                                many: "мест",
+                                other: "места",
+                                zero: "мест",
+                                two: "места",
+                              }[new Intl.PluralRules("ru-RU").select(locations.length)]
+                            }{" "}
+                            хранения
                           </span>
                         </div>
                       </div>
